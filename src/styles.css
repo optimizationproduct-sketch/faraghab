@@ -1,0 +1,65 @@
+@import "tailwindcss";
+@import "@fontsource/vazirmatn/400.css";
+@import "@fontsource/vazirmatn/500.css";
+@import "@fontsource/vazirmatn/600.css";
+@import "@fontsource/vazirmatn/700.css";
+@import "@fontsource/markazi-text/500.css";
+@import "@fontsource/markazi-text/600.css";
+@import "@fontsource/markazi-text/700.css";
+
+@theme {
+  --color-paper: #f3ede3;
+  --color-paper-deep: #e7dfd2;
+  --color-ink: #1a1612;
+  --color-ink-soft: #5c534a;
+  --color-steel: #2c3438;
+  --color-steel-mid: #3d474c;
+  --color-copper: #b5683a;
+  --color-copper-deep: #8c4e2c;
+  --color-line: #d9cfc3;
+  --font-sans: "Vazirmatn", system-ui, sans-serif;
+  --font-display: "Markazi Text", "Vazirmatn", serif;
+  --radius-lab: 1.25rem;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    background: var(--color-paper-deep);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+  ::selection {
+    background: var(--color-copper);
+    color: var(--color-paper);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+.chip-row {
+  scrollbar-width: none;
+}
+.chip-row::-webkit-scrollbar {
+  display: none;
+}
+
+.member {
+  transition: stroke-width 200ms ease;
+}
